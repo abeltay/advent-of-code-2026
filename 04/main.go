@@ -21,19 +21,15 @@ func minInstr(text string, length int) []byte {
 		if ptr >= length {
 			ptr = 0
 		}
-		if ins[ptr] == '?' {
-			if text[i] != '?' {
-				ins[ptr] = text[i]
-			}
+		if text[i] == '?' {
 			continue
 		}
-		if ins[ptr] != '?' {
-			if text[i] == '?' {
-				continue
-			}
-			if text[i] != ins[ptr] {
-				return nil
-			}
+		if ins[ptr] == '?' {
+			ins[ptr] = text[i]
+			continue
+		}
+		if text[i] != ins[ptr] {
+			return nil
 		}
 	}
 	return ins
