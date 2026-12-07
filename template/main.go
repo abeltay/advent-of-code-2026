@@ -14,10 +14,10 @@ type line struct {
 }
 */
 
-func parseInput(filename string) [][]byte {
+func parseInput(filename string) []string {
 	in := utilities.ParseFile(filename)
 
-	var arr [][]byte
+	var arr []string
 	for _, row := range in {
 		/*
 			var l line
@@ -28,7 +28,7 @@ func parseInput(filename string) [][]byte {
 			}
 			arr = append(arr, l)
 		*/
-		arr = append(arr, []byte(row))
+		arr = append(arr, row)
 	}
 	return arr
 }
@@ -37,7 +37,7 @@ func part1(filename string) int {
 	in := parseInput(filename)
 	for _, row := range in {
 		for _, item := range row {
-			fmt.Print(string(item))
+			fmt.Print(item)
 		}
 		fmt.Println()
 	}
