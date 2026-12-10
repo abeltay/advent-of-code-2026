@@ -33,8 +33,7 @@ func parseInput(filename string) []string {
 	return arr
 }
 
-func part1(filename string) int {
-	in := parseInput(filename)
+func part1(in []string) int {
 	for _, row := range in {
 		for _, item := range row {
 			fmt.Print(item)
@@ -46,6 +45,6 @@ func part1(filename string) int {
 	return ans
 }
 
-func part2(filename string) int {
+func part2(in []string) int {
 	return 0
 }

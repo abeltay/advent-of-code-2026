@@ -6,20 +6,20 @@ import (
 )
 
 func TestParts(t *testing.T) {
-	testFile := "testdata/test.txt"
-	got := part1(testFile)
+	test := parseInput("testdata/test.txt")
+	got := part1(test)
 	want := 0
 	if got != want {
 		t.Fatalf("got %v want %v", got, want)
 	}
-	// got2 := part2(testFile)
+	// got2 := part2(test)
 	// want2 := 0
 	// if got2 != want2 {
 	// 	t.Fatalf("got %v want %v", got2, want2)
 	// }
 
 	fmt.Println("Running input.txt")
-	actualFile := "testdata/input.txt"
-	fmt.Println("Answer for part 1:", part1(actualFile))
-	// fmt.Println("Answer for part 2:", part2(actualFile))
+	actual := parseInput("testdata/input.txt")
+	fmt.Println("Answer for part 1:", part1(actual))
+	// fmt.Println("Answer for part 2:", part2(actual))
 }
